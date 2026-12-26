@@ -1,54 +1,24 @@
-<!--
-  For the buttons to work, every release must include these three files, with exactly these names:
-    FloppaMiner-Windows-x64.exe
-    FloppaMiner-Linux-x86_64.AppImage
-    FloppaMiner-Android.apk
-  The version number goes in the release tag (v1.0.0…), not in the file names.
--->
+# FloppaMiner
 
-<p align="center">
-  <img src="assets/img/big-floppa.webp" alt="Big Floppa staring at you" width="380">
-</p>
+FloppaMiner is a cryptocurrency mining app for Windows, Linux and Android.
 
-<h1 align="center">FloppaMiner</h1>
+You choose a coin, enter your wallet address and a pool, and press start. The app shows your hashrate, your accepted shares and your temperatures while it runs.
 
-<p align="center">
-  <strong>Big Floppa mines. You sleep.</strong>
-</p>
+## What it does
 
-<p align="center">
-  <a href="https://github.com/lma103/FloppaMiner/releases/latest/download/FloppaMiner-Windows-x64.exe"><img src="assets/img/download-windows.svg" alt="Download for Windows" width="232" height="56"></a>
-  <a href="https://github.com/lma103/FloppaMiner/releases/latest/download/FloppaMiner-Linux-x86_64.AppImage"><img src="assets/img/download-linux.svg" alt="Download for Linux" width="232" height="56"></a>
-  <a href="https://github.com/lma103/FloppaMiner/releases/latest/download/FloppaMiner-Android.apk"><img src="assets/img/download-android.svg" alt="Download for Android" width="232" height="56"></a>
-</p>
+- **Windows and Linux:** mines with the graphics card, the processor, or both at the same time. It has a graphical interface and a command line.
+- **Android 10 and later:** mines with the processor.
+- **Failover:** switches to a backup pool if the main one stops responding.
+- **Temperature protection:** slows down or stops when the hardware gets too hot.
+- **No developer fee:** the app only mines to the wallet you enter.
 
----
+## Supported coins
 
-## How it works
+| Mined with | Coins |
+|---|---|
+| Graphics card | Ravencoin, Neoxa, Ethereum Classic, Firo, Ergo, Iron Fish, Bitcoin |
+| Processor | Monero, Zephyr, Verus, Bitcoin |
 
-1. You download.
-2. You run it.
-3. Floppa mines.
+On Android: Monero, Zephyr, Verus and Bitcoin.
 
-That's it. Floppa doesn't read the docs, and neither do you.
-
-## Questions nobody asked
-
-**Is Big Floppa really the one mining?**\
-He supervises. From the couch.
-
-**Will my PC or phone get hot?**\
-Mining keeps the processor busy, so yes. Floppa loves the warmth.
-
-**Android says the app is unknown?**\
-Allow installs from your browser when it asks. Floppa isn't unknown, he's famous.
-
-**Is it a cat?**\
-It's a caracal. Never tell him he's a cat.
-
-**When's the next release?**\
-Probably on a Friday. Floppa Friday.
-
----
-
-<p align="center"><sub><a href="LICENSE">MIT License</a> · no Floppa was disturbed during his nap</sub></p>
+AMD graphics cards are supported. NVIDIA support is included but has not been tested on real hardware.

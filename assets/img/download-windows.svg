@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="232" height="56" viewBox="0 0 232 56" role="img" aria-label="Download for Windows">
-  <title>Download for Windows</title>
-  <rect x="0.5" y="0.5" width="231" height="55" rx="4" fill="#9a5b22" stroke="#84491a"/>
-  <g fill="none" stroke="#fbf6ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M28 17v15M22 26.5l6 6 6-6M20 38h16"/>
-  </g>
-  <text x="52" y="24" fill="#fbf6ee" fill-opacity="0.82" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="0.9">DOWNLOAD FOR</text>
-  <text x="52" y="43" fill="#fbf6ee" font-family="'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600">Windows</text>
-</svg>
