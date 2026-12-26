@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "algorithms": [
+    {"id": "kawpow", "name": "KawPow", "gpu": true, "cpu": true, "coins": ["RVN", "NEOX"]},
+    {"id": "etchash", "name": "Etchash", "gpu": true, "cpu": true, "coins": ["ETC"]},
+    {"id": "firopow", "name": "FiroPoW", "gpu": true, "cpu": true, "coins": ["FIRO"]},
+    {"id": "autolykos2", "name": "Autolykos v2", "gpu": true, "cpu": false, "coins": ["ERG"]},
+    {"id": "fishhash", "name": "FishHash", "gpu": true, "cpu": false, "coins": ["IRON"]},
+    {"id": "nexapow", "name": "NexaPoW", "gpu": true, "cpu": false, "coins": ["NEXA"]},
+    {"id": "randomx", "name": "RandomX", "gpu": false, "cpu": true, "coins": ["XMR", "ZEPH"]},
+    {"id": "verushash", "name": "VerusHash 2.2", "gpu": false, "cpu": true, "coins": ["VRSC"]},
+    {"id": "sha256", "name": "SHA-256d", "gpu": true, "cpu": true, "coins": ["BTC"]}
+  ],
+  "coins": [
+    {"symbol": "RVN", "name": "Ravencoin", "algo": "kawpow", "gpu": true, "cpu": true, "worker_in_password": false,
+     "cpu_mode": "full", "cpu_memory_limit": 8192, "cpu_primary": false, "verified_on": "2026-09-13",
+     "evidence": "Pool connection tested. No share has been accepted by a real pool yet.",
+     "pools": [
+       {"name": "2Miners", "url": "stratum+ssl://rvn.2miners.com:16060"},
+       {"name": "2Miners US", "url": "stratum+ssl://us-rvn.2miners.com:16060"},
+       {"name": "2Miners Asia", "url": "stratum+ssl://asia-rvn.2miners.com:16060"}]},
+    {"symbol": "ETC", "name": "Ethereum Classic", "algo": "etchash", "gpu": true, "cpu": true, "worker_in_password": false,
+     "cpu_mode": "full", "cpu_memory_limit": 8192, "cpu_primary": false, "verified_on": "2026-09-13",
+     "evidence": "Pool connection tested. No share has been accepted by a real pool yet.",
+     "pools": [
+       {"name": "2Miners", "url": "stratum+ssl://etc.2miners.com:11010"},
+       {"name": "2Miners US", "url": "stratum+ssl://us-etc.2miners.com:11010"},
+       {"name": "2Miners Asia", "url": "stratum+ssl://asia-etc.2miners.com:11010"}]},
+    {"symbol": "XMR", "name": "Monero", "algo": "randomx", "gpu": false, "cpu": true, "worker_in_password": true,
+     "cpu_mode": "auto", "cpu_memory_limit": 4096, "cpu_primary": true, "verified_on": "2026-09-14",
+     "evidence": "Pool login handshake tested. No share has been accepted by a real pool yet.",
+     "plaintext_reason": "The TLS ports of SupportXMR, MoneroOcean and C3Pool presented self-signed certificates, so these pools use plain TCP.",
+     "pools": [
+       {"name": "SupportXMR", "url": "stratum+tcp://pool.supportxmr.com:3333"},
+       {"name": "MoneroOcean", "url": "stratum+tcp://gulf.moneroocean.stream:10004"},
+       {"name": "C3Pool", "url": "stratum+tcp://mine.c3pool.com:13333"}]},
+    {"symbol": "ZEPH", "name": "Zephyr", "algo": "randomx", "gpu": false, "cpu": true, "worker_in_password": false,
+     "cpu_mode": "auto", "cpu_memory_limit": 4096, "cpu_primary": true, "verified_on": "2026-09-13",
+     "evidence": "125 of 125 shares accepted during testing on Kryptex, including a 5 h 47 min run next to a GPU session. The pools listed here were not share-tested.",
+     "pools": [
+       {"name": "2Miners", "url": "stratum+ssl://zeph.2miners.com:12222"},
+       {"name": "2Miners US", "url": "stratum+ssl://us-zeph.2miners.com:12222"},
+       {"name": "2Miners Asia", "url": "stratum+ssl://asia-zeph.2miners.com:12222"}]},
+    {"symbol": "FIRO", "name": "Firo", "algo": "firopow", "gpu": true, "cpu": false, "worker_in_password": false,
+     "cpu_mode": "full", "cpu_memory_limit": 8192, "cpu_primary": false, "verified_on": "2026-09-14",
+     "evidence": "Pool connection tested; the pool refused a placeholder login. No share has been submitted.",
+     "plaintext_reason": "Only one Firo pool could be verified and its TLS port uses a self-signed certificate, so the address and jobs travel unencrypted.",
+     "pools": [
+       {"name": "firo.cedric-crispin.com", "url": "stratum+tcp://firo.cedric-crispin.com:4064"}]},
+    {"symbol": "VRSC", "name": "Verus", "algo": "verushash", "gpu": false, "cpu": true, "worker_in_password": false,
+     "cpu_mode": "light", "cpu_memory_limit": 4096, "cpu_primary": true, "verified_on": "2026-09-14",
+     "evidence": "3 of 3 shares accepted during testing on LuckPool.",
+     "plaintext_reason": "LuckPool's TLS port presented an expired certificate in every region, so the address and jobs travel unencrypted.",
+     "pools": [
+       {"name": "LuckPool EU", "url": "stratum+tcp://eu.luckpool.net:3956"},
+       {"name": "LuckPool NA", "url": "stratum+tcp://na.luckpool.net:3956"},
+       {"name": "LuckPool AP", "url": "stratum+tcp://ap.luckpool.net:3956"}]},
+    {"symbol": "NEOX", "name": "Neoxa", "algo": "kawpow", "gpu": true, "cpu": false, "worker_in_password": false,
+     "cpu_mode": "full", "cpu_memory_limit": 8192, "cpu_primary": false, "verified_on": "2026-09-14",
+     "evidence": "4 of 4 shares accepted during testing on rplant, over TLS.",
+     "pools": [
+       {"name": "rplant EU", "url": "stratum+ssl://stratum-eu.rplant.xyz:17069"},
+       {"name": "rplant NA", "url": "stratum+ssl://stratum-na.rplant.xyz:17069"},
+       {"name": "rplant Asia", "url": "stratum+ssl://stratum-asia.rplant.xyz:17069"}]},
+    {"symbol": "ERG", "name": "Ergo", "algo": "autolykos2", "gpu": true, "cpu": false, "worker_in_password": false,
+     "cpu_mode": "full", "cpu_memory_limit": 8192, "cpu_primary": false, "verified_on": "2026-09-14",
+     "evidence": "310 of 310 shares accepted during testing on Kryptex.",
+     "pools": [
+       {"name": "Kryptex", "url": "stratum+ssl://erg.kryptex.network:8021"},
+       {"name": "2Miners", "url": "stratum+ssl://erg.2miners.com:18888"},
+       {"name": "2Miners US", "url": "stratum+ssl://us-erg.2miners.com:18888"}]},
+    {"symbol": "IRON", "name": "Iron Fish", "algo": "fishhash", "gpu": true, "cpu": false, "worker_in_password": false,
+     "cpu_mode": "full", "cpu_memory_limit": 8192, "cpu_primary": false, "verified_on": "2026-09-14",
+     "evidence": "2 of 2 shares accepted during testing on Kryptex. The HeroMiners pools listed here were not share-tested.",
+     "plaintext_reason": "No Iron Fish pool TLS port answered, so the address and jobs travel unencrypted.",
+     "pools": [
+       {"name": "HeroMiners DE", "url": "stratum+tcp://de.ironfish.herominers.com:1145"},
+       {"name": "HeroMiners FI", "url": "stratum+tcp://fi.ironfish.herominers.com:1145"},
+       {"name": "HeroMiners US", "url": "stratum+tcp://us.ironfish.herominers.com:1145"}]},
+    {"symbol": "BTC", "name": "Bitcoin", "algo": "sha256", "gpu": true, "cpu": true, "worker_in_password": false,
+     "cpu_mode": "auto", "cpu_memory_limit": 4096, "cpu_primary": false, "verified_on": "2026-10-25",
+     "evidence": "1 of 1 share accepted from the CPU engine and 1 of 1 from the AMD OpenCL engine during testing on zpool, with a placeholder login. The CUDA kernel is compiled but was never run on an NVIDIA GPU. A CPU or GPU earns shares, not blocks, next to Bitcoin ASICs.",
+     "plaintext_reason": "No TLS port of zpool's SHA-256 stratum was tried, so the address and jobs travel unencrypted.",
+     "pools": [
+       {"name": "zpool", "url": "stratum+tcp://sha256.mine.zpool.ca:3333"}]}
+  ],
+  "dual_pairs": ["rvn+xmr", "etc+xmr", "rvn+zeph", "rvn+etc", "etc+rvn", "firo+xmr", "rvn+vrsc", "neox+xmr", "erg+xmr", "iron+xmr"]
+}

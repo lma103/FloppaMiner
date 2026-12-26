@@ -1,0 +1,4 @@
+build/
+Debian/out/
+Universal/out/
+__pycache__/

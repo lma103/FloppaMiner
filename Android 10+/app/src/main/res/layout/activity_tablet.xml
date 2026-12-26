@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tabletScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tablet optimization"
+            android:textColor="@color/text"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            style="@style/Hint"
+            android:text="FloppaMiner never closes, disables or uninstalls any app: it analyzes, recommends and opens Android's settings. You decide, and everything stays reversible. No root." />
+
+        <TextView
+            android:id="@+id/tabletStats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:fontFamily="monospace"
+            android:padding="12dp"
+            android:textColor="@color/text"
+            android:textSize="13sp" />
+
+        <TextView style="@style/Label" android:text="Mode" />
+        <RadioGroup
+            android:id="@+id/tabletModeGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/tabletSafe"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:checked="true"
+                android:text="SAFE"
+                android:textColor="@color/text" />
+
+            <RadioButton
+                android:id="@+id/tabletAggressive"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="AGGRESSIVE"
+                android:textColor="@color/text" />
+        </RadioGroup>
+        <TextView
+            android:id="@+id/tabletModeHint"
+            style="@style/Hint" />
+
+        <Button
+            android:id="@+id/optimizeSelfButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_start"
+            android:stateListAnimator="@null"
+            android:text="OPTIMIZE FLOPPAMINER"
+            android:textColor="#FFFFFFFF"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/optimizeSelfResult"
+            style="@style/Hint" />
+
+        <Button
+            android:id="@+id/scanAppsButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input"
+            android:stateListAnimator="@null"
+            android:text="SHOW APPS TO DISABLE"
+            android:textColor="@color/text"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/usageRow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/Hint"
+                android:layout_marginTop="0dp"
+                android:text="To spot apps running in the background, Android offers &quot;usage access&quot; (time spent in a foreground service over 24 h, last use). Optional, granted in Settings; the data stays on the tablet and is not saved." />
+            <Button
+                android:id="@+id/usageButton"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_input"
+                android:stateListAnimator="@null"
+                android:text="Open usage access settings"
+                android:textAllCaps="false"
+                android:textColor="@color/text" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/scanStatusText"
+            style="@style/Hint" />
+
+        <TextView
+            android:id="@+id/heavyLabel"
+            style="@style/Label"
+            android:text="Heavy apps"
+            android:visibility="gone" />
+        <LinearLayout
+            android:id="@+id/heavyList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView
+            android:id="@+id/optionalLabel"
+            style="@style/Label"
+            android:text="Optional apps"
+            android:visibility="gone" />
+        <LinearLayout
+            android:id="@+id/optionalList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView
+            android:id="@+id/protectedLabel"
+            style="@style/Label"
+            android:text="Protected apps"
+            android:visibility="gone" />
+        <TextView
+            android:id="@+id/protectedList"
+            style="@style/Hint" />
+
+        <TextView style="@style/Label" android:text="Tips" />
+        <TextView
+            style="@style/Hint"
+            android:lineSpacingMultiplier="1.2"
+            android:text="• Turn the screen off while mining: it is the biggest power draw besides the CPU (some tablets also slow the CPU with the screen off).\n• Close unneeded recent apps (Overview button › Clear all).\n• Turn off auto-sync for accounts you do not use (Settings › Accounts).\n• Avoid live wallpapers and widgets that refresh often.\n• Prefer Wi-Fi to mobile data.\n• Standard charger rather than fast charging while mining: less battery heat.\n• Tablet on a hard, ventilated surface, without a case, away from heat sources.\n• Battery saver brings FloppaMiner down to the Eco thread count: this is intended and not worked around." />
+    </LinearLayout>
+</ScrollView>

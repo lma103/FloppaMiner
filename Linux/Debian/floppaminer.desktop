@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=FloppaMiner
+GenericName=Cryptocurrency miner
+Comment=GPU and CPU cryptocurrency miner
+Exec=floppaminer-gui
+Icon=floppaminer
+Terminal=false
+Categories=Utility;
+Keywords=miner;mining;crypto;monero;ravencoin;verus;bitcoin;
+StartupNotify=true

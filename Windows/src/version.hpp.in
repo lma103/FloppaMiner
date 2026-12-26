@@ -1,0 +1,9 @@
+#pragma once
+
+namespace floppa {
+
+inline constexpr const char* kFloppaVersion = "@PROJECT_VERSION@";
+
+inline constexpr const char* kFloppaUserAgent = "FloppaMiner/@PROJECT_VERSION@";
+
+}

@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:fitsSystemWindows="true">
+
+    <ScrollView
+        android:id="@+id/configView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="FloppaMiner"
+                android:textColor="@color/text"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CPU mining · Android 10+"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/lastEndText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card"
+                android:padding="10dp"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp"
+                android:visibility="gone" />
+
+            <TextView style="@style/Label" android:text="1 · Algorithm" />
+            <Spinner
+                android:id="@+id/algoSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_input"
+                android:popupBackground="@color/input" />
+
+            <TextView style="@style/Label" android:text="2 · Coin" />
+            <Spinner
+                android:id="@+id/coinSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_input"
+                android:popupBackground="@color/input" />
+
+            <TextView
+                android:id="@+id/addressLabel"
+                style="@style/Label"
+                android:text="3 · Payout address" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/addressInput"
+                    style="@style/Input"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:hint="Public receiving address"
+                    android:importantForAutofill="no"
+                    android:inputType="textNoSuggestions|textVisiblePassword" />
+
+                <Button
+                    android:id="@+id/scanButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:text="Scan QR"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text" />
+            </LinearLayout>
+            <TextView
+                style="@style/Hint"
+                android:text="Only your public address. FloppaMiner never asks for a seed phrase, a private key or a wallet password." />
+
+            <TextView style="@style/Label" android:text="4 · Pool" />
+            <Spinner
+                android:id="@+id/poolSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_input"
+                android:popupBackground="@color/input" />
+            <EditText
+                android:id="@+id/customPoolInput"
+                style="@style/Input"
+                android:layout_marginTop="8dp"
+                android:hint="stratum+tcp://host:port  or  stratum+ssl://host:port"
+                android:importantForAutofill="no"
+                android:inputType="textUri|textNoSuggestions"
+                android:visibility="gone" />
+            <TextView
+                android:id="@+id/poolNote"
+                style="@style/Hint" />
+
+            <TextView style="@style/Label" android:text="Worker (optional)" />
+            <EditText
+                android:id="@+id/workerInput"
+                style="@style/Input"
+                android:hint="android"
+                android:importantForAutofill="no"
+                android:inputType="textNoSuggestions"
+                android:maxLength="32" />
+
+            <TextView style="@style/Label" android:text="CPU threads" />
+            <RadioGroup
+                android:id="@+id/threadsGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/threadsAuto"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Auto"
+                    android:textColor="@color/text" />
+
+                <RadioButton
+                    android:id="@+id/threadsManual"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Manual"
+                    android:textColor="@color/text" />
+            </RadioGroup>
+            <SeekBar
+                android:id="@+id/threadsSeek"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" />
+            <TextView
+                android:id="@+id/threadsValue"
+                style="@style/Hint" />
+
+            <TextView style="@style/Label" android:text="Mode" />
+            <RadioGroup
+                android:id="@+id/modeGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/modeEco"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Eco"
+                    android:textColor="@color/text" />
+
+                <RadioButton
+                    android:id="@+id/modeBalanced"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Balanced"
+                    android:textColor="@color/text" />
+
+                <RadioButton
+                    android:id="@+id/modeMax"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Max"
+                    android:textColor="@color/text" />
+            </RadioGroup>
+            <TextView
+                android:id="@+id/modeHint"
+                style="@style/Hint" />
+
+            <Button
+                android:id="@+id/overclockButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_stop"
+                android:stateListAnimator="@null"
+                android:text="OVERCLOCKING"
+                android:textColor="#FFFFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+            <TextView
+                style="@style/Hint"
+                android:text="Will run hotter and drain the battery faster"
+                android:textColor="@color/error" />
+            <TextView
+                android:id="@+id/overclockActive"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_alert"
+                android:padding="10dp"
+                android:text="OVERCLOCKING ACTIVE\nTemperature and power draw may increase. Every core, normal priority; the thermal protections stay on (throttling at 40 °C, stop at 45 °C)."
+                android:textColor="#FFFFFFFF"
+                android:textSize="13sp"
+                android:visibility="gone" />
+            <TextView
+                android:id="@+id/modeCurrent"
+                style="@style/Hint"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/text_secondary" />
+
+            <TextView
+                android:id="@+id/advancedToggle"
+                style="@style/Label"
+                android:layout_marginTop="20dp"
+                android:minHeight="40dp"
+                android:gravity="center_vertical"
+                android:text="▸ Advanced settings"
+                android:textColor="@color/text" />
+
+            <LinearLayout
+                android:id="@+id/advancedPanel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/datasetLabel"
+                    style="@style/Label"
+                    android:layout_marginTop="0dp"
+                    android:text="RandomX dataset" />
+                <RadioGroup
+                    android:id="@+id/datasetGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/datasetAuto"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Auto"
+                        android:textColor="@color/text" />
+
+                    <RadioButton
+                        android:id="@+id/datasetLight"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Light"
+                        android:textColor="@color/text" />
+
+                    <RadioButton
+                        android:id="@+id/datasetFull"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Full"
+                        android:textColor="@color/text" />
+                </RadioGroup>
+                <TextView
+                    android:id="@+id/datasetHint"
+                    style="@style/Hint"
+                    android:text="Full: 2080 MiB dataset + 256 MiB cache, only when available memory allows it. Light: cache only (256 MiB), slower, same result." />
+
+                <CheckBox
+                    android:id="@+id/jitCheck"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:checked="true"
+                    android:text="RandomX JIT (self-tested; interpreter otherwise)"
+                    android:textColor="@color/text" />
+
+                <TextView
+                    style="@style/Label"
+                    android:text="Low battery stop" />
+                <SeekBar
+                    android:id="@+id/lowBatterySeek"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/lowBatteryValue"
+                    style="@style/Hint" />
+                <TextView
+                    style="@style/Hint"
+                    android:text="Protections always on, even in Max and Overclocking: battery ≥ 40 °C → thermal throttling (1 thread); battery ≥ 45 °C → immediate stop; Android thermal status MODERATE/SEVERE → fewer threads, CRITICAL or above → stop." />
+
+                <Button
+                    android:id="@+id/selfTestButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_input"
+                    android:stateListAnimator="@null"
+                    android:text="Engine self-test (reference vectors)"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text" />
+                <TextView
+                    android:id="@+id/selfTestResult"
+                    style="@style/Hint"
+                    android:fontFamily="monospace" />
+
+                <TextView
+                    style="@style/Label"
+                    android:text="Processor" />
+                <TextView
+                    android:id="@+id/cpuInfo"
+                    style="@style/Hint"
+                    android:fontFamily="monospace" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/tabletButton"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_input"
+                android:stateListAnimator="@null"
+                android:text="Tablet optimization"
+                android:textAllCaps="false"
+                android:textColor="@color/text" />
+
+            <TextView
+                android:id="@+id/configError"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="@color/error"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/startButton"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_start"
+                android:stateListAnimator="@null"
+                android:text="START MINING"
+                android:textColor="#FFFFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/Hint"
+                android:layout_marginTop="10dp"
+                android:text="Mining runs as a foreground service with a persistent notification and a STOP button. It greatly reduces battery life and heats the device. Nothing starts automatically." />
+        </LinearLayout>
+    </ScrollView>
+
+    <include
+        layout="@layout/mining_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+</FrameLayout>
