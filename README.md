@@ -21,4 +21,4 @@ You choose a coin, enter your wallet address and a pool, and press start. The ap
 
 On Android: Monero, Zephyr, Verus and Bitcoin.
 
-AMD graphics cards are supported. NVIDIA support is included but has not been tested on real hardware.
+AMD graphics cards are supported. NVIDIA support is included but has not been tested on real hardware (sorry).
