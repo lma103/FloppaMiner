@@ -8,7 +8,7 @@ You choose a coin, enter your wallet address and a pool, and press start. The ap
 
 - **Windows and Linux:** mines with the graphics card, the processor, or both at the same time. It has a graphical interface and a command line.
 - **Android 10 and later:** mines with the processor.
-- **Failover:** switches to a backup pool if the main one stops responding.
+- **Failover (Windows and Linux):** switches to a backup pool if the main one stops responding.
 - **Temperature protection:** slows down or stops when the hardware gets too hot.
 - **No developer fee:** the app only mines to the wallet you enter.
 
